@@ -35,8 +35,8 @@ One short per run. Runs unattended: never ask Simon for approval or a topic. Pos
    #Shorts #MarketingTips #DigitalMarketing #<one topic hashtag>
    ```
 7. **Add the entry** to `shorts/topics.json` (date, slug, topic, source). Commit and push the video, caption and log to the working branch.
-8. **Queue in Buffer** (`create_post`): channel `6b0d89848541f09ecbf6c053`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` = the target 08:30 with the correct London offset (+00:00 in winter, +01:00 in summer), `text` = the caption file, video asset `https://cdn.jsdelivr.net/gh/simonkingsnorth/sk-shorts@<branch>/shorts/<file>.mp4`, `metadata.youtube` = `{type: "short", title: <under 70 characters plus " #Shorts">, categoryId: "27", isAiGenerated: true, privacy: "public", madeForKids: false}`.
-9. **Verify:** `curl -sI` the jsDelivr URL returns 200, and Buffer shows the post as `scheduled` with a video duration. If the video won't fetch, wait a minute and re-check; branch URLs can be cached.
+8. **Queue in Buffer** (`create_post`): channel `6b0d89848541f09ecbf6c053`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` = the target 08:30 with the correct London offset (+00:00 in winter, +01:00 in summer), `text` = the caption file, video asset `https://cdn.jsdelivr.net/gh/simonkingsnorth/sk-shorts@<full commit SHA from git rev-parse HEAD after pushing>/shorts/<file>.mp4` (pin the commit SHA, not the branch: branch URLs return 404 or stale files for hours after a push), `metadata.youtube` = `{type: "short", title: <under 70 characters plus " #Shorts">, categoryId: "27", isAiGenerated: true, privacy: "public", madeForKids: false}`.
+9. **Verify:** `curl -sI` the jsDelivr URL returns 200 with the same size as the local file, and Buffer shows the post as `scheduled` with a video duration. If the video won't fetch, wait a minute and re-check; branch URLs can be cached.
 10. **Report** in 3 lines: topic, the scheduled time, and any problem. Send nothing else.
 
 ## If something goes wrong
