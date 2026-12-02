@@ -1,3 +1,14 @@
 [
-  {"date": "2026-12-01", "slug": "clarity-v2", "topic": "Finish the sentence 'After reading this, my customer will be able to...' before writing any post", "source": "original tip"}
+  {
+    "date": "2026-12-01",
+    "slug": "clarity-v2",
+    "topic": "Finish the sentence 'After reading this, my customer will be able to...' before writing any post",
+    "source": "original tip"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "prune-old-pages",
+    "topic": "Content pruning: improve old pages first, merge weak ones with a redirect, remove only what can't be saved",
+    "source": "simonkingsnorth.com/content-pruning-updating-a-great-seo-tip/"
+  }
 ]
