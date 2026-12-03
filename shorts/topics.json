@@ -10,5 +10,11 @@
     "slug": "prune-old-pages",
     "topic": "Content pruning: improve old pages first, merge weak ones with a redirect, remove only what can't be saved",
     "source": "simonkingsnorth.com/content-pruning-updating-a-great-seo-tip/"
+  },
+  {
+    "date": "2026-12-03",
+    "slug": "faq-real-questions",
+    "topic": "Write FAQs from real customer questions and answer each in the first sentence",
+    "source": "simonkingsnorth.com/faqs-are-dead-long-live-faqs/"
   }
 ]
