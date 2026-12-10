@@ -1,14 +1,14 @@
-# Long-video slate. Videos publish at 07:00 UK on the date shown. A Short may only bridge to a video dated today or earlier.
-2026-12-14 Simon Says: SEO vs GEO vs AEO: What Actually Matters
-2026-12-16 I Asked ChatGPT, Claude and Gemini to Recommend My Business
-2026-12-18 10 Marketing Trends That Will Define 2027
-2026-12-21 The 7 Marketing Skills AI Cannot Replace
-2026-12-23 Can AI Run a Whole Marketing Strategy? I Tested It
-2026-12-24 What I Would Do With a Marketing Budget in 2027
-2026-12-28 How to Get Your Business Recommended by ChatGPT
-2026-12-30 I Reviewed Five Businesses' AI Visibility
-2026-12-31 The Marketing Mistakes Costing B2B Companies Leads
-2027-01-04 Why Some Brands Are Brilliant at Marketing
-2027-01-06 Which AI Tool Should Marketers Pay For? Tested
-2027-01-08 What Marketers Told Us About AI and Their Jobs
-After 8 Jan: slate needs refreshing (see the YouTube Growth Plan doc).
+# Long-video slate. Videos publish at 07:00 UK on the date shown, before that day's 08:30 Short. A Short may only bridge to a video dated today or earlier.
+2026-12-14 Simon Says: Stop Redesigning Your Website. Fix These 5 Conversion Killers First
+2026-12-16 Simon Tests Marketing: I Audited Five Landing Pages Live. What Would I Change?
+2026-12-18 This Week in Marketing: 10 Marketing Trends That Will Define 2027
+2026-12-21 Simon Says: You Do Not Need a PR Agency. Here Is How to Get Press Coverage Yourself
+2026-12-23 Simon Tests Marketing: I Reviewed Five Brands' TikTok Accounts. What Works and What Doesn't
+2026-12-24 This Week in Marketing: The 2026 Marketing Year in Review
+2026-12-28 Simon Says: Your Email List Is Worth More Than Your Followers
+2026-12-30 Simon Tests Marketing: Can AI Run a Whole Marketing Strategy? I Tested It
+2026-12-31 Simon Says: How I Would Spend a First £1,000 on TikTok Ads
+2027-01-04 Simon Says: Content Marketing in 2027. Do Fewer Things and Do Them Better
+2027-01-06 Simon Tests Marketing: Can AI Plan a PR Campaign? I Tested It
+2027-01-08 This Week in Marketing: 10 Conversion Tests to Run in January
+After 8 Jan: slate needs refreshing (see the YouTube Growth Plan doc). The marketers-and-AI survey video is planned for Fri 2027-02-12 (survey closes end of January), not before.
