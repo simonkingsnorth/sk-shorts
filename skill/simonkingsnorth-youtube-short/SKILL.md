@@ -22,6 +22,7 @@ Simon's plan: make the channel the go-to YouTube channel for professional market
 - **Series feel:** contrarian tips use "Simon says..." and can close "...and that's what Simon says".
 - **Vary the presenter** by weekday using Runway `generate_talking_video` with `characterId` (same ElevenLabs audio): Mon Studio `f836bbc2-780c-4217-a128-239b34a18d9f`; Tue Whiteboard `b15155fc-eb08-4b62-b86d-9fe913a98365`; Wed Analyst `1c9023d0-51a7-4296-bb32-5a8f203a1e1a`; Thu Newsroom `baf6898a-8626-47bf-81fd-203a005fbf0d`; Fri original `32491bc1-d85c-4de5-b763-f019f172bb34`. If a character isn't ready, use the original headshot.
 - **No sales call to action.** The only call to action is to watch the long video. Services only mentioned occasionally, never salesy.
+- **Build a week ahead.** Every Short is made and queued at least 7 days before it publishes. The point is slack: if a generation fails, a connector drops or a video slips, there is a week to fix it before anything is missed. If the queue is less than 7 days deep, say so in the report and build the shortfall before building anything further out.
 - **One Short a day, and a companion Short always wins the day.** A companion Short (the one made alongside a long video) takes the slot. The daily Short never shares a day with one: it goes on the next weekday that has no Short on the channel. Two Shorts in a day is wrong even at different times.
 - **Report** gets a 4th line: which long video, hook type and presenter.
 
