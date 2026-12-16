@@ -14,7 +14,7 @@
 
 2026-12-16 | 3ZegOUM5e6Y       | Simon Says: Stop Redesigning Your Website. Fix These 5 Conversion Killers First
 2026-12-??  | -                 | Simon Tests Marketing: I Scored Five Brands on Trust. Here Is How to Build It
-2026-12-??  | -                 | This Week in Marketing: 10 Marketing Trends That Will Define 2027
+2026-12-17 | vYdmyRfuTgs       | This Week in Marketing: 10 Marketing Trends That Will Define 2027  (live 08:45)
 2026-12-??  | -                 | Simon Says: You Do Not Need a PR Agency. Here Is How to Get Press Coverage Yourself
 2026-12-??  | -                 | Simon Tests Marketing: I Reviewed Five Brands' TikTok Accounts. What Works and What Doesn't
 2026-12-??  | -                 | This Week in Marketing: The 2026 Marketing Year in Review
