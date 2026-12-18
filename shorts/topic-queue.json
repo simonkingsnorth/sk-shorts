@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08",
-  "eligible_total": 227,
+  "generated": "2026-12-18",
+  "eligible_total": 220,
   "queue": [
     {
       "path": "/unlocking-smarter-marketing-with-googles-causmos/",
@@ -63,6 +63,21 @@
       "excerpt": "This Zoho guide explains what the Zoho suite does, which of its apps are worth your time and whether it is the right fit for your business. It is written for freelancers, founders and small marketing and sales teams who are tired of juggling separate tools for email, projects, customers and finance. Zoho is a suite of cloud-based business applications designed to bring those jobs together. By the end of this article "
     },
     {
+      "path": "/is-salesforce-right-for-your-business/",
+      "url": "https://simonkingsnorth.com/is-salesforce-right-for-your-business/",
+      "title": "Is Salesforce Right for Your Business?",
+      "date": "2025-01-23",
+      "updated": "2026-11-29",
+      "topic": "strategy",
+      "description": "Is Salesforce right for your business? A practical look at its editions, benefits, drawbacks, costs and alternatives so you can decide whether it fits your goals.",
+      "takeaways": [
+        "At its core, Salesforce is a cloud-based CRM platform that helps you manage interactions with your customers, prospects, and team.",
+        "CRM, or Customer Relationship Management, is a type of software designed to help businesses manage their interactions with customers, clients, and sales prospects.",
+        "One of Salesforce's biggest draws is its flexibility and comprehensive CRM features."
+      ],
+      "excerpt": "Is Salesforce right for your business, or would a simpler CRM do the job for less? When it comes to managing customer relationships and streamlining workflows, Salesforce is often the first name that comes to mind. It's one of the most powerful CRM platforms available, and it's used across industries and businesses of all sizes. But Salesforce isn't a one-size-fits-all solution. It's a substantial investment of time "
+    },
+    {
       "path": "/comparing-ai-chatbots-chatgpt-gemini-bard-and-beyond/",
       "url": "https://simonkingsnorth.com/comparing-ai-chatbots-chatgpt-gemini-bard-and-beyond/",
       "title": "Comparing AI Chatbots: ChatGPT, Gemini, Claude and Beyond",
@@ -123,6 +138,21 @@
       "excerpt": "Decentralisation in marketing means shifting power, data and audiences away from a handful of big platforms and back towards users, communities and brands' own channels. This article is for marketers, founders and business leaders who keep hearing about Web 3.0, blockchain and decentralised social media and want to know what is real, what is hype and what to do about it. Unlike Web 2.0, where centralised platforms li"
     },
     {
+      "path": "/mastering-the-art-of-building-brand-awareness/",
+      "url": "https://simonkingsnorth.com/mastering-the-art-of-building-brand-awareness/",
+      "title": "Mastering the Art of Building Brand Awareness​",
+      "date": "2024-08-23",
+      "updated": "2026-11-29",
+      "topic": "brand",
+      "description": "A practical guide to building brand awareness: why it drives trust and growth, which channels work, and how to measure recall, recognition and share of voice.",
+      "takeaways": [
+        "Brand awareness is essential for establishing trust and credibility.",
+        "Brand awareness also plays a crucial role in fostering customer loyalty and retention.",
+        "In a crowded marketplace, brand awareness can provide a significant competitive advantage."
+      ],
+      "excerpt": "Building brand awareness is the work of making sure the people who might buy from you know you exist, remember you and think of you at the moment they need what you sell. This guide is for founders, marketing managers and small teams who want a practical plan rather than a vague aim to \"get our name out there\". In more than 25 years of marketing I have seen the same pattern again and again: awareness is easy to talk "
+    },
+    {
       "path": "/building-a-long-term-content-strategy-for-business-growth/",
       "url": "https://simonkingsnorth.com/building-a-long-term-content-strategy-for-business-growth/",
       "title": "Content is King but Strategy is Emperor: Building a Long-Term Content Strategy for Business Growth",
@@ -151,6 +181,51 @@
         "With this wealth of data, content creators can pinpoint their audience’s pain points, preferences, and content consumption behaviours."
       ],
       "excerpt": "A data-driven content strategy is the most reliable way I know to stand out when every brand and creator is publishing more than ever. This article is for marketers, content teams and business owners who want their content to be chosen on evidence rather than guesswork. The content landscape is crowded and competitive, so to create really compelling content you need an angle, and data gives you one. By the end you wi"
+    },
+    {
+      "path": "/storytelling-hacks-captivating-your-audience-with-authentic-narratives/",
+      "url": "https://simonkingsnorth.com/storytelling-hacks-captivating-your-audience-with-authentic-narratives/",
+      "title": "Storytelling Hacks: Captivating Your Audience with Authentic Narratives",
+      "date": "2024-04-09",
+      "updated": "2026-11-29",
+      "topic": "brand",
+      "description": "Exploring how your brand can captivate and enthrall audiences through stories that are as true as they are engaging",
+      "takeaways": [
+        "Stories help people make sense of the world and remember a message in a way that lists of facts rarely do.",
+        "Authenticity means having a story that reflects the core values and identity of your brand.",
+        "A compelling story often rides on the back of a well-managed reveal."
+      ],
+      "excerpt": "Good brand storytelling starts from an old truth: people buy from people they know, like and trust. When attention is scarce and every feed is crowded, building that trust is harder than ever, and a well-told story is one of the most reliable ways to do it. This article is for marketers, founders and content teams who want their brand's stories to be noticed, believed and remembered. By the end you will be able to fi"
+    },
+    {
+      "path": "/navigating-the-data-privacy-landscape/",
+      "url": "https://simonkingsnorth.com/navigating-the-data-privacy-landscape/",
+      "title": "Data Privacy Compliance for Marketers: How to Stay Compliant and Build Trust",
+      "date": "2024-04-03",
+      "updated": "2026-11-29",
+      "topic": "content",
+      "description": "A practical UK guide to data privacy compliance for marketers: UK GDPR, the PECR cookie rules and what the Data (Use and Access) Act 2025 changed.",
+      "takeaways": [
+        "Data privacy boils down to the right of individuals to control their personal information.",
+        "As the value of personal data becomes increasingly evident, governments around the world are taking action to protect their citizens.",
+        "To comply with these regulations and protect customer data, businesses must take a proactive approach to data privacy."
+      ],
+      "excerpt": "Data privacy compliance is now part of everyday marketing, not a job you can leave to the legal team. Businesses collect more customer information than ever, and how you handle it affects your reputation, your conversion rates and your exposure to fines. This guide is for UK marketers, founders and business owners who use customer data for email, advertising, analytics or personalisation. By the end you will understa"
+    },
+    {
+      "path": "/marketing_automation_tools_2024/",
+      "url": "https://simonkingsnorth.com/marketing_automation_tools_2024/",
+      "title": "11 Marketing Automation Tools You Need to Know About",
+      "date": "2024-03-21",
+      "updated": "2026-11-29",
+      "topic": "ai",
+      "description": "A practical guide to 11 leading marketing automation tools, from HubSpot and Klaviyo to Marketo Engage, with what each does best and how to choose the right one.",
+      "takeaways": [
+        "Marketing Automation refers to the use of software and technology to automate, streamline, and measure marketing tasks and workflows.",
+        "Most leading platforms now build AI agents into their automation, so clean data and clear processes matter more than ever.",
+        "The right tool depends on your business model: B2B lead management, e-commerce retention or small-business email each suit different platforms."
+      ],
+      "excerpt": "Marketing automation tools save time, make personalisation possible at scale and connect your marketing to sales, but only if you choose one that fits your business. Every year these platforms add new features, integrations and, increasingly, AI agents that can plan campaigns and write and send messages for you. That makes the choice harder, not easier. This article is for marketing leaders, founders and small-busine"
     },
     {
       "path": "/hubspot-good-or-bad/",
@@ -196,6 +271,21 @@
         "For most marketers the answer is not either/or: test both, judge each on your own results, and keep owned channels such as email at the centre of your plan."
       ],
       "excerpt": "The Threads vs X question has moved a long way since Meta launched Threads as a text-based rival to Twitter in July 2023. When I first wrote this article, the question was whether Threads would destroy Twitter. Twitter has since been renamed X, merged into Elon Musk's AI company xAI and folded into SpaceX, while Threads has grown into one of the largest conversation apps in the world. This article is for marketers an"
+    },
+    {
+      "path": "/how-to-build-a-marketing-kpi-dashboard/",
+      "url": "https://simonkingsnorth.com/how-to-build-a-marketing-kpi-dashboard/",
+      "title": "How to Build a Marketing KPI Dashboard",
+      "date": "2023-08-31",
+      "updated": "2026-11-29",
+      "topic": "data-and-analytics",
+      "description": "Data gives marketers the insights and information they need to build a successful marketing strategy.",
+      "takeaways": [
+        "A marketing KPI dashboard is a platform that collects, tracks and presents data.",
+        "The most commonly tracked marketing KPIs are reach, engagement, conversions, qualified leads, return on investment and customer lifetime value against cost.",
+        "The type of marketing KPI dashboard a business chooses will depend on the type of datasets they want to monitor, the insights they want to gather and how much investment they’re prepared to make."
+      ],
+      "excerpt": "A marketing KPI dashboard brings your most important marketing numbers into one place, so you can see what's working and act on it quickly. Many businesses collect plenty of data but struggle to access it, trust it or turn it into decisions. This article is for marketing managers, founders and business owners who want a clear, reliable view of performance without drowning in reports. I'll explain what a dashboard is,"
     }
   ]
 }
