@@ -12,20 +12,21 @@
 #
 # If no line qualifies, bridge to "my latest videos on the channel" and say so in the report.
 
-2026-12-17 | -                 | Simon Says: Stop Redesigning Your Website. Fix These 5 Conversion Killers First
 2026-12-??  | -                 | Simon Tests Marketing: I Scored Five Brands on Trust. Here Is How to Build It
-2026-12-??  | -                 | This Week in Marketing: 10 Marketing Trends That Will Define 2027
-2026-12-??  | -                 | Simon Says: You Do Not Need a PR Agency. Here Is How to Get Press Coverage Yourself
+2026-12-21 | lv1q9CGHXkg       | Simon Says: You Do Not Need a PR Agency. Here Is How to Get Press Yourself (scheduled, private until 21 Dec 07:00)
 2026-12-??  | -                 | Simon Tests Marketing: I Reviewed Five Brands' TikTok Accounts. What Works and What Doesn't
-2026-12-??  | -                 | This Week in Marketing: The 2026 Marketing Year in Review
+2026-12-23 | mlDv_4JDLqY       | This Week in Marketing: The 2026 Marketing Year in Review: What Actually Changed (scheduled, private until 23 Dec 07:00)
 2026-12-??  | -                 | Simon Says: Your Email List Is Worth More Than Your Followers
 2026-12-??  | -                 | Simon Tests Marketing: Can AI Run a Whole Marketing Strategy? I Tested It
+2026-12-30 | 1z8Z0ayausM       | Simon Says: Build Your 2027 Marketing Plan In January (8 Steps, With The Data) (scheduled, private until 30 Dec 07:00)
 2026-12-??  | -                 | Simon Says: How I Would Spend a First £1,000 on TikTok Ads
 2027-01-??  | -                 | Simon Says: Content Marketing in 2027. Do Fewer Things and Do Them Better
 2027-01-??  | -                 | Simon Tests Marketing: I Ran the GEO Checklist on My Own Website. Here Is the Score
 2027-01-??  | -                 | This Week in Marketing: 10 Conversion Tests to Run in January
 
 # Already live on the channel, safe to bridge to:
+2026-12-17 | vYdmyRfuTgs | 10 Marketing Trends That Will Define 2027 (With The Data)
+2026-12-16 | 3ZegOUM5e6Y | Stop Redesigning Your Website. Fix These 5 Conversion Killers First
 2026-12-16 | KMNcpA4UBP0 | How to use TikTok for marketing: organic and paid
 2026-12-15 | Mr3AcUKylHg | Web 3.0 marketing: what has arrived and what hasn't
 2026-12-14 | V6i67OQIEr4 | Marketing on a budget: how to make limited resources go further
