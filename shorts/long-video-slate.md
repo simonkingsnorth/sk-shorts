@@ -18,6 +18,7 @@
 2026-12-23 | mlDv_4JDLqY       | This Week in Marketing: The 2026 Marketing Year in Review: What Actually Changed (scheduled, private until 23 Dec 07:00)
 2026-12-??  | -                 | Simon Says: Your Email List Is Worth More Than Your Followers
 2026-12-??  | -                 | Simon Tests Marketing: Can AI Run a Whole Marketing Strategy? I Tested It
+2026-12-28 | S4p0mxSdY-A       | Simon Says: How to Brief an Agency Without Wasting Money (The 9-Part Brief) (scheduled, private until 28 Dec 07:00)
 2026-12-30 | 1z8Z0ayausM       | Simon Says: Build Your 2027 Marketing Plan In January (8 Steps, With The Data) (scheduled, private until 30 Dec 07:00)
 2026-12-??  | -                 | Simon Says: How I Would Spend a First £1,000 on TikTok Ads
 2027-01-??  | -                 | Simon Says: Content Marketing in 2027. Do Fewer Things and Do Them Better
