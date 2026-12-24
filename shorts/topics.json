@@ -64,5 +64,11 @@
     "slug": "humour-test",
     "topic": "Humour in marketing: write three versions, ask real customers who it's from, leave it out if in doubt",
     "source": "simonkingsnorth.com/unleashing-the-power-of-humour-in-marketing/"
+  },
+  {
+    "date": "2026-12-29",
+    "slug": "campaign-causal-impact",
+    "topic": "Did the campaign really work: compare a control region, use pre-launch weeks as baseline, check the uncertainty range includes zero (Causmos)",
+    "source": "simonkingsnorth.com/unlocking-smarter-marketing-with-googles-causmos/"
   }
 ]
