@@ -1,0 +1,12 @@
+Email Marketing in 2027: What Still Works and What to Stop
+https://youtu.be/jcvR9aj-5k8
+
+Microsoft said failing mail would go to the junk folder. Six days before it started they changed their minds, and since 5 May 2025 Outlook rejects it outright with a 550 error instead. So you can be failing authentication completely and see nothing in your email reporting except a slightly higher bounce rate nobody looks at.
+
+Try it today: ask whoever runs your DNS to confirm SPF, DKIM and DMARC are in place and passing on every domain you send from, including the ones your sales and events tools use.
+
+More marketing tips: https://simonkingsnorth.com
+
+Narrated by an AI version of Simon's voice, with his AI avatar, created with his consent.
+
+#Shorts #MarketingTips #DigitalMarketing #EmailMarketing
