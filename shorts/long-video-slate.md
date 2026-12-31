@@ -21,6 +21,7 @@
 2026-12-28 | S4p0mxSdY-A       | Simon Says: How to Brief an Agency Without Wasting Money (The 9-Part Brief) (scheduled, private until 28 Dec 07:00)
 2026-12-30 | 1z8Z0ayausM       | Simon Says: Build Your 2027 Marketing Plan In January (8 Steps, With The Data) (scheduled, private until 30 Dec 07:00)
 2026-12-??  | -                 | Simon Says: How I Would Spend a First £1,000 on TikTok Ads
+2027-01-07 | OxZRvqdNE6A       | This Week in Marketing: CES 2027 Is On: What Marketers Should Watch (scheduled, private until 7 Jan 07:00)
 2027-01-??  | -                 | Simon Says: Content Marketing in 2027. Do Fewer Things and Do Them Better
 2027-01-??  | -                 | Simon Tests Marketing: I Ran the GEO Checklist on My Own Website. Here Is the Score
 2027-01-??  | -                 | This Week in Marketing: 10 Conversion Tests to Run in January
